@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Git Activity</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #e0e7ff, #f5f3ff, #dbeafe);
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            padding: 45px 35px;
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 25px;
+
+            box-shadow: 0 20px 50px rgba(59, 70, 120, 0.15);
+
+            transition: 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 60px rgba(59, 70, 120, 0.2);
+        }
+
+        .git-icon {
+            width: 85px;
+            height: 85px;
+            margin: 0 auto 25px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: #24292f;
+            color: white;
+            border-radius: 22px;
+
+            font-size: 42px;
+
+            box-shadow: 0 12px 25px rgba(36, 41, 47, 0.25);
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 12px;
+        }
+
+        .highlight {
+            color: #6366f1;
+        }
+
+        p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 8px;
+        }
+
+        .activity {
+            margin-top: 28px;
+            padding: 18px;
+            background: rgba(99, 102, 241, 0.08);
+            border-radius: 15px;
+            border-left: 4px solid #6366f1;
+        }
+
+        .activity p {
+            margin: 0;
+            color: #475569;
+            font-weight: 500;
+        }
+
+        .buttons {
+            margin-top: 28px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 11px 20px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .btn-primary {
+            background: #6366f1;
+            color: white;
+            box-shadow: 0 8px 18px rgba(99, 102, 241, 0.25);
+        }
+
+        .btn-primary:hover {
+            background: #4f46e5;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #475569;
+            border: 1px solid #e2e8f0;
+        }
+
+        .btn-secondary:hover {
+            background: #f8fafc;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 500px) {
+            .container {
+                padding: 35px 22px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .git-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="git-icon">
+            <i class="fa-brands fa-git-alt"></i>
+        </div>
+
+        <h1>Hello, <span class="highlight">Git!</span></h1>
+
+        <p>
+            Welcome to my Git Activity #3.
+        </p>
+
+        <div class="activity">
+            <p>
+                <i class="fa-solid fa-code-branch"></i>
+                I am learning Git and GitHub to manage and track my projects.
+            </p>
+        </div>
+
+        <div class="buttons">
+            <a href="#" class="btn btn-primary">
+                <i class="fa-brands fa-github"></i>
+                GitHub
+            </a>
+
+            <a href="#" class="btn btn-secondary">
+                <i class="fa-solid fa-code"></i>
+                My Activity
+            </a>
+        </div>
+
+        <div class="footer">
+            Activity #3 • Learning Git & GitHub
+        </div>
+
+    </div>
+
+</body>
+</html>
